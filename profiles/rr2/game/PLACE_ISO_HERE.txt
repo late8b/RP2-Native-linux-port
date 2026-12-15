@@ -1,0 +1,6 @@
+Place your own Ridge Racer 2 (Europe, Australia) [UCES-00422] PSP UMD .iso file here,
+then run ./setup.sh from the repository root (or pass the ISO path directly:
+  ./setup.sh /path/to/RidgeRacer2.iso
+).
+
+No game files are included with this project.

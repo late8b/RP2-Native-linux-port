@@ -1,0 +1,23 @@
+[game]
+name = "Ridge Racer 2"
+disc_id = "UCES-00422"
+psp_disc_id = "UCES00422"
+region = "PAL (Europe, Australia)"
+module = "RRPSP"
+module_version = "1.1"
+ram_mb = 32
+load_base = "0x08804000"
+entry = "0x08804128"
+gp = "0x08A04480"
+
+[input]
+# Encrypted PSP_GAME/SYSDIR/EBOOT.BIN and unencrypted PSP_GAME/SYSDIR/BOOT.BIN
+# from the user's own Ridge Racer 2 (EUR/AUS) UMD image.
+encrypted_eboot_sha256 = "b7e6d4676df838a5326d835e0cb77a7377d454960f352e66f9fe50cde9996981"
+expected_sha256 = "a0d5e898cf83db745c6cff22df68035dbd4d8994371715972ae7df5751a881d4"
+executable = "game/EBOOT.ELF"
+disc_image = "game/disc.iso"
+
+[output]
+analysis_dir = "analysis"
+generated_dir = "generated"

@@ -1,0 +1,24 @@
+# Build outputs
+out/
+build/
+
+# User-supplied game data, saves, and derived AOT/analysis files (never commit)
+profiles/rr2/game/*
+!profiles/rr2/game/PLACE_ISO_HERE.txt
+profiles/rr2/generated/
+profiles/rr2/analysis/
+profiles/rr2/captures/
+
+# Common local artifacts
+*.iso
+*.cso
+*.bin
+*.BIN
+*.elf
+*.ELF
+*.o
+*.obj
+*.log
+.DS_Store
+__pycache__/
+*.pyc
